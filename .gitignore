@@ -1,0 +1,12 @@
+# Dataset complet (à télécharger, trop lourd pour Git)
+dataset/stage1_train/
+dataset/stage1_test/
+dataset/*.zip
+
+# Sorties générées
+results/apercus/
+
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+vision_artificielle/
